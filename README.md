@@ -22,22 +22,64 @@ ShieldAuth is a modern, ultra-secure React application featuring **Apple Liquid 
 
 ---
 
-## 🚀 Quick Start
+## 🚀 Installation & Setup Guide
 
-### 1. Install Dependencies
+Whether you downloaded the **ZIP file** or cloned via **Git**, follow these steps to run the application on your computer:
+
+### Prerequisites
+Make sure you have **Node.js** (v18 or higher) installed on your system.
+- Check version: `node -v`
+- Download Node.js from [https://nodejs.org/](https://nodejs.org/) if not installed.
+
+---
+
+### Step 1: Download / Extract or Clone
+
+#### Option A: If you downloaded the ZIP file
+1. Right-click the downloaded `loginreact-main.zip` file and select **Extract All...**.
+2. Open your terminal / command prompt and navigate to the extracted folder:
+   ```bash
+   cd path/to/extracted/loginreact
+   ```
+
+#### Option B: If cloning via Git
+Open terminal and run:
+```bash
+git clone https://github.com/akhileshbenni/loginreact.git
+cd loginreact
+```
+
+---
+
+### Step 2: Install Dependencies
+Inside the project folder, run:
 ```bash
 npm install
 ```
+*This installs React, Vite, Lucide Icons, and Canvas Confetti packages.*
 
-### 2. Run Local Development Server
+---
+
+### Step 3: Run the Development Server
 ```bash
 npm run dev
 ```
 
-### 3. Build for Production
-```bash
-npm run build
+Once started, the terminal will show your local access URL:
+```text
+  VITE v8.1.5 ready in 1200 ms
+
+  ➜ Local:   http://localhost:5173/
 ```
+
+Open `http://localhost:5173/` in your web browser!
+
+---
+
+### 🔑 Demo Credentials to Test Features
+- **Email**: `alex@shield.io`
+- **Password**: `Shield#2026`
+- **2FA OTP Code**: `123456`
 
 ---
 
